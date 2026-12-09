@@ -1,0 +1,20 @@
+<div class="header-row">
+  <h1>Daftar Tim Esports</h1>
+  <a href="index.php?entity=tim&action=add" class="btn btn-primary">+ Tambah Tim</a>
+</div>
+<div style="overflow-x:auto;">
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama Tim</th>
+        <th>Kota Asal</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ROWS}}
+    </tbody>
+  </table>
+</div>
+<div class="footer-bar">Total Tim: <strong>{{TOTAL}}</strong></div>

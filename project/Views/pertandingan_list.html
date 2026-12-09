@@ -1,0 +1,22 @@
+<div class="header-row">
+  <h1>Jadwal & Skor Pertandingan</h1>
+  <a href="index.php?entity=pertandingan&action=add" class="btn btn-primary">+ Tambah Pertandingan</a>
+</div>
+<div style="overflow-x:auto;">
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Tim</th>
+        <th>Cabang Game</th>
+        <th>Tanggal Tanding</th>
+        <th>Skor</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ROWS}}
+    </tbody>
+  </table>
+</div>
+<div class="footer-bar">Total Pertandingan: <strong>{{TOTAL}}</strong></div>

@@ -1,0 +1,20 @@
+<div class="header-row">
+  <h1>Daftar Cabang Game</h1>
+  <a href="index.php?entity=game&action=add" class="btn btn-primary">+ Tambah Game</a>
+</div>
+<div style="overflow-x:auto;">
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama Game</th>
+        <th>Genre</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ROWS}}
+    </tbody>
+  </table>
+</div>
+<div class="footer-bar">Total Game: <strong>{{TOTAL}}</strong></div>

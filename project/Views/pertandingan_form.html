@@ -1,0 +1,27 @@
+<div class="header-row">
+  <h1>{{FORM_TITLE}}</h1>
+</div>
+<form method="POST" action="{{FORM_ACTION}}">
+  <div class="form-group">
+    <label>Tim</label>
+    <select name="id_tim" required>
+      {{TIM_OPTIONS}}
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Cabang Game</label>
+    <select name="id_game" required>
+      {{GAME_OPTIONS}}
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Tanggal Tanding</label>
+    <input type="date" name="tanggal_tanding" value="{{TANGGAL_TANDING}}" required />
+  </div>
+  <div class="form-group">
+    <label>Skor</label>
+    <input type="number" name="skor" value="{{SKOR}}" required />
+  </div>
+  <button type="submit" class="btn btn-primary">Simpan</button>
+  <a href="index.php?entity=pertandingan" class="btn btn-secondary">Batal</a>
+</form>

@@ -1,0 +1,21 @@
+<div class="header-row">
+  <h1>{{FORM_TITLE}}</h1>
+</div>
+<form method="POST" action="{{FORM_ACTION}}">
+  <div class="form-group">
+    <label>Tim</label>
+    <select name="id_tim" required>
+      {{TIM_OPTIONS}}
+    </select>
+  </div>
+  <div class="form-group">
+    <label>Nickname</label>
+    <input type="text" name="nickname" value="{{NICKNAME}}" required />
+  </div>
+  <div class="form-group">
+    <label>Role</label>
+    <input type="text" name="role" value="{{ROLE}}" required />
+  </div>
+  <button type="submit" class="btn btn-primary">Simpan</button>
+  <a href="index.php?entity=pemain" class="btn btn-secondary">Batal</a>
+</form>

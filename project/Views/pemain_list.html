@@ -1,0 +1,21 @@
+<div class="header-row">
+  <h1>Daftar Pemain Esports</h1>
+  <a href="index.php?entity=pemain&action=add" class="btn btn-primary">+ Tambah Pemain</a>
+</div>
+<div style="overflow-x:auto;">
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nickname</th>
+        <th>Role</th>
+        <th>Tim</th>
+        <th>Aksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{ROWS}}
+    </tbody>
+  </table>
+</div>
+<div class="footer-bar">Total Pemain: <strong>{{TOTAL}}</strong></div>

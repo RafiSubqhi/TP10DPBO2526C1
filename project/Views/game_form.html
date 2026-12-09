@@ -1,0 +1,15 @@
+<div class="header-row">
+  <h1>{{FORM_TITLE}}</h1>
+</div>
+<form method="POST" action="{{FORM_ACTION}}">
+  <div class="form-group">
+    <label>Nama Game</label>
+    <input type="text" name="nama_game" value="{{NAMA_GAME}}" required />
+  </div>
+  <div class="form-group">
+    <label>Genre</label>
+    <input type="text" name="genre" value="{{GENRE}}" required />
+  </div>
+  <button type="submit" class="btn btn-primary">Simpan</button>
+  <a href="index.php?entity=game" class="btn btn-secondary">Batal</a>
+</form>
